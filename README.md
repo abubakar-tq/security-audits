@@ -35,17 +35,6 @@ Audits are conducted using:
 
 ---
 
-## Repository Structure
 
-Each audit directory follows this structure:
 
-project-name/
-├── report.md
-├── findings/
-│   ├── H-01-issue-title.md
-│   ├── M-01-issue-title.md
-│   └── ...
-└── poc/
-    └── Exploit.t.sol
 
----
